@@ -1,27 +1,6 @@
 # SalesReport
 
-This project demonstrates how to connect GitHub-hosted CSV and Excel files to Power BI and build a sales analysis dashboard.
+This reports shows sales information for Company X.
 
-Data Sources
-CustomerTable.csv
-DateTable.csv
-ProductTable.csv
-RegionTable.csv
-SalesRepTable.csv
-SalesTable.csv
-BudgetTable.xlsx
+<img width="1078" height="382" alt="image" src="https://github.com/user-attachments/assets/84c35380-ba7f-4e2b-b45d-2034c66a0298" />
 
-Features
-Sales analysis by product
-Sales analysis by region
-Budget vs Actual comparison
-Revenue and profitability analysis
-Star schema data model
-
-Technologies
-Power BI
-Power Query
-GitHub
-
-Repository
-https://github.com/mmalva/SalesReport
