@@ -10,15 +10,18 @@ RegionTable.csv
 SalesRepTable.csv
 SalesTable.csv
 BudgetTable.xlsx
+
 Features
 Sales analysis by product
 Sales analysis by region
 Budget vs Actual comparison
 Revenue and profitability analysis
 Star schema data model
+
 Technologies
 Power BI
 Power Query
 GitHub
+
 Repository
 https://github.com/mmalva/SalesReport
